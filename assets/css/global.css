@@ -96,6 +96,12 @@ h1, h2, h3, h4, h5, h6,
     -webkit-backdrop-filter: blur(16px);
 }
 
+.navbar-light .navbar-brand,
+.navbar-light .navbar-brand:hover,
+.navbar-light .navbar-brand:focus {
+    color: var(--link-accent);
+}
+
 .inline-badge {
     height: 16px;
     max-width: 42px;
