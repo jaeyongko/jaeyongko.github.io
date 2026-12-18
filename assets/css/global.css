@@ -2,6 +2,7 @@
 
 :root {
     --link-accent: #086B33;
+    --card-radius: 0.4rem;
 }
 
 a,
@@ -19,47 +20,25 @@ body {
     padding-top: 5.0rem;
 }
 
-body[data-page="home"] {
-    position: relative;
-    isolation: isolate;
-}
-
-body[data-page="home"]::before {
-    content: "";
-    position: absolute;
-    inset: 0 0 auto;
-    z-index: -1;
-    height: clamp(24rem, 50vw, 42rem);
-    background:
-        linear-gradient(to bottom, rgba(248, 249, 250, 0.68), rgba(248, 249, 250, 0.88) 65%, #f8f9fa),
-        url("../images/personal/sail1.jpg") center 40% / cover;
-}
-
 h1, h2, h3, h4, h5, h6,
 .h1, .h2, .h3, .h4, .h5, .h6 {
     font-weight: 700;
 }
 
-.card {
-    border-radius: 0.8rem!important;
-}
-
-.card-img-overlay {
-    border-radius: 0.8rem!important;
-}
-
+.card,
+.card-img-overlay,
 .rounded-xl {
-    border-radius: 0.8rem!important;
+    border-radius: var(--card-radius) !important;
 }
 
 .rounded-xl-bottom {
-    border-bottom-right-radius: 0.8rem !important;
-    border-bottom-left-radius: 0.8rem !important;
+    border-bottom-right-radius: var(--card-radius) !important;
+    border-bottom-left-radius: var(--card-radius) !important;
 }
 
 .rounded-xl-top {
-    border-top-left-radius: 0.8rem !important;
-    border-top-right-radius: 0.8rem !important;
+    border-top-left-radius: var(--card-radius) !important;
+    border-top-right-radius: var(--card-radius) !important;
 }
 
 
@@ -261,7 +240,7 @@ div.lazy {
     height: auto;
     max-width: min(80vw, 520px);
     max-height: 320px;
-    border-radius: 0.8rem;
+    border-radius: var(--card-radius);
     scroll-snap-align: start;
 }
 
@@ -357,7 +336,7 @@ div.lazy {
     margin: 0;
     flex: none;
     background: white;
-    border-radius: 0.8rem;
+    border-radius: var(--card-radius);
     overflow: hidden;
     scroll-snap-align: start;
     box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
