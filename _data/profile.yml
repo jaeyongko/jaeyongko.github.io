@@ -3,10 +3,7 @@ secondary_name: ""
 navbar_name: "Jaeyong Ko"
 
 positions:
-- name: M.S. Student
-- name: Industrial Engineering
-- name: Seoul National University
-- name: Data Science & Business Analytics Lab
+- name: "M.S. Student · IE · SNU"
 
 email: "jyko22@snu.ac.kr"
 cv_link: /cv/CV_jaeyongko_public.pdf
