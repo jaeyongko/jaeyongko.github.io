@@ -45,7 +45,11 @@ h1, h2, h3, h4, h5, h6,
     border-top-right-radius: var(--card-radius) !important;
 }
 
-.home-sections .shadow-sm {
+.home-main-card > :first-child {
+    margin-top: 0 !important;
+}
+
+.home-main-card .shadow-sm {
     background-color: transparent !important;
     border-radius: 0 !important;
     box-shadow: none !important;

@@ -61,16 +61,12 @@ experience:
   advisor_name: Prof. Walid Jomaa
   advisor_url: https://www.polymtl.ca/expertises/en/jomaa-walid
   date: Apr. 2024 - Aug. 2024
-  details:
-  - Human-centric smart manufacturing workcells for Industry 5.0 applications.
 - name: Financial Engineering Lab, KAIST
   logo: /assets/images/badges/KAIST_logo.png
   position: "Research Intern"
   advisor_name: Prof. Woo Chang Kim
   advisor_url: https://felab.kaist.ac.kr/team.html
   date: Dec. 2023 - Feb. 2024
-  details:
-  - Reinforcement learning applications for goal-based wealth management.
 
 projects:
 - name: Development of Core Foundation Model and AI Agent Technology for Thermal-Process Manufacturing
