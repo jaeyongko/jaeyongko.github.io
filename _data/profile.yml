@@ -20,21 +20,22 @@ portrait_caption: "Jaeyong Ko"
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    Hi! I am Jaeyong Ko, an M.S. student in Industrial Engineering at Seoul
-    National University, advised by
-    <a href="https://dsba.snu.ac.kr/professor/" target="_blank">Prof. Pilsung Kang</a>
-    in the
-    <a href="https://dsba.snu.ac.kr/" target="_blank">Data Science &amp; Business Analytics Lab</a>.
+    Hi! I’m Jaeyong Ko 🦫, a master’s student in Industrial Engineering at Seoul
+    National University, where I also earned my bachelor’s degree. Currently, I
+    work with <a href="https://dsba.snu.ac.kr/professor/" target="_blank">Prof. Pilsung Kang</a>
+    in the <a href="https://dsba.snu.ac.kr/" target="_blank">Data Science &amp; Business Analytics Lab</a>
+    and with <a href="https://yukyunglee.com/" target="_blank">Dr. Yukyung Lee</a>.
   </p>
   <p>
-    My research focuses on reasoning in LLMs, VLMs, and unified models.
-    My work on LLM mathematical reasoning includes
-    <a href="/cliff-token/">Cliff Tokens</a>, which was accepted to ICLR 2027.
-    I have also worked on financial-domain benchmarks. I am currently exploring
-    visual latent reasoning, with the goal
-    of bringing visual thinking from a unified model's generation branch into
-    its understanding branch. Ultimately, I aim to develop unified reasoning
-    models that surpass the combined capabilities of separate, specialized models.
+    My research focuses on how models can reason and act in the physical world.
+    Building on my work on reasoning in LLMs, vision-language models, and unified
+    multimodal models, I’m interested in how embodied agents can use compact visual
+    representations to predict and compare the outcomes of possible actions. I want
+    their reasoning to stay grounded in what they observe and make it possible to
+    trace which visual details informed their decisions.
+  </p>
+  <p>
+    Feel free to reach out for research discussions and collaboration!
   </p>
 
 education:
