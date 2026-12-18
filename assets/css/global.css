@@ -9,6 +9,10 @@ a:hover {
     color: var(--link-accent);
 }
 
+a[href]:not(.text-reset, .navbar a) {
+    font-weight: 700;
+}
+
 body {
     font-family: "Lato", sans-serif;
     font-weight: 400;
