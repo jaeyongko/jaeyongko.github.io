@@ -119,6 +119,10 @@ h1, h2, h3, h4, h5, h6,
     white-space: nowrap;
 }
 
+.profile-cv-link {
+    font-size: calc(1em - 2pt);
+}
+
 .cover-image {
     width: 180px;
     max-height: 120px;
