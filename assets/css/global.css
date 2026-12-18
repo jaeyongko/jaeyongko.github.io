@@ -46,12 +46,20 @@ h1, h2, h3, h4, h5, h6,
     box-shadow: none !important;
 }
 
+.home-sections h6 {
+    font-size: calc(1rem + 2pt);
+}
+
 .text-profile-position {
     font-weight: 400;
 }
 
 .profile-name-ko {
     font-family: "Noto Sans KR", sans-serif;
+}
+
+.profile-portrait {
+    border-radius: 0.2rem;
 }
 
 .text-profile-bio {
@@ -96,6 +104,10 @@ h1, h2, h3, h4, h5, h6,
 
 .publication-page-item {
     overflow: hidden;
+}
+
+.publication-title {
+    font-size: calc(1.25rem + 1pt);
 }
 
 .publication-page-cover {
