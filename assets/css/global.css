@@ -20,14 +20,8 @@ body {
     padding-top: 5.0rem;
 }
 
-@media (min-width: 992px) {
-    .home-page {
-        background-color: #fcfcfd;
-    }
-
-    .home-page > .container-lg {
-        background-color: #fff;
-    }
+.home-page {
+    background-color: #fcfcfd;
 }
 
 h1, h2, h3, h4, h5, h6,
@@ -52,6 +46,7 @@ h1, h2, h3, h4, h5, h6,
 }
 
 .home-sections .shadow-sm {
+    background-color: transparent !important;
     border-radius: 0 !important;
     box-shadow: none !important;
 }

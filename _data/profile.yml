@@ -94,12 +94,10 @@ industry_experience:
   logo: /assets/images/badges/exgram.png
   position: Product Manager Intern
   date: Jul. 2022 - Oct. 2022
-  dept: Planned app configurations and push notifications for Veloo.
 - name: SNU Startup Consulting Group (ACT)
   logo: /assets/images/badges/act.png
   position: President & Team Member
   date: Mar. 2023 - Dec. 2023
-  dept: Led student consulting engagements and developed GTM strategies for startup clients.
 - name: Republic of Korea Army
   logo: /assets/images/badges/roka.png
   position: Sergeant
@@ -110,21 +108,20 @@ awards:
   logo: /assets/images/badges/neurips.jpeg
   organization: NeurIPS 2026
   date: 2026
-- name: Master’s Student Research Grant (1 year)
+- name: Master’s Student Research Grant
   logo: /assets/images/badges/NRF.png
   organization: "National Research Foundation of Korea"
   date: 2026
 - name: Outstanding Paper Award
   logo: /assets/images/badges/KDMS.png
-  organization: Poster Presentation, 2026 KDMS Summer Conference
+  organization: 2026 KDMS Summer Conference
   date: 2026
-- name: BK21 Graduate Research Fellowship (6 months)
+- name: BK21 Graduate Research Fellowship
   logo: /assets/images/badges/bk21.png
   organization: National Research Foundation of Korea
   date: 2025
 - name: 15th Lee Junghan Award
   logo: /assets/images/badges/snu_ui_download.png
-  organization: Undergraduate Academic Category
   date: 2023
 
 skills:

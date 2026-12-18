@@ -106,12 +106,14 @@
                             {% endif %}
                             <div class="media-body">
                                 <div class="d-flex">
-                                    <div>{{ item.name }}</div>
-                                    <div class="small ml-auto mt-auto no-break"><em>{{ item.date }}</em></div>
+                                    <div>
+                                        {{ item.name }}
+                                        {% if item.organization %}
+                                        <span class="small">({{ item.organization }})</span>
+                                        {% endif %}
+                                    </div>
+                                    <div class="small ml-auto mt-auto pl-2 no-break"><em>{{ item.date }}</em></div>
                                 </div>
-                                {% if item.organization %}
-                                <div class="small">{{ item.organization }}</div>
-                                {% endif %}
                             </div>
                         </li>
                         {% endfor %}
