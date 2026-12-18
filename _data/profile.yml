@@ -27,8 +27,10 @@ short_bio: >-
   </p>
   <p>
     My research focuses on reasoning in LLMs, VLMs, and unified models.
-    Previously, I worked on LLM mathematical reasoning and financial-domain
-    benchmarks. I am currently exploring visual latent reasoning, with the goal
+    My work on LLM mathematical reasoning includes
+    <a href="/cliff-token/">Cliff Tokens</a>, which was accepted to ICLR 2027.
+    I have also worked on financial-domain benchmarks. I am currently exploring
+    visual latent reasoning, with the goal
     of bringing visual thinking from a unified model's generation branch into
     its understanding branch. Ultimately, I aim to develop unified reasoning
     models that surpass the combined capabilities of separate, specialized models.

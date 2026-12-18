@@ -1,9 +1,9 @@
 ---
 title: "Cliff Tokens: Analyzing Failure Trigger Tokens in LLM Mathematical Reasoning"
-date: 2026-06-25 00:00:00 +0900
+date: 2026-12-16 00:00:00 +0900
 selected: true
-pub: "arXiv preprint arXiv:2606.25524"
-pub_date: "2026"
+pub: "ICLR"
+pub_date: "2027"
 cover: /assets/images/covers/cliff_figure.png
 abstract: >-
   Identifies single-token triggers that can sharply change the success or
