@@ -9,7 +9,7 @@
                         {% for item in site.data.profile.education %}
                         <li class="media mb-1">
                             {% if item.logo %}
-                            <img src="{{ item.logo | relative_url }}" alt="{{ item.name }}" class="entry-logo mr-1 mt-1">
+                            <img src="{{ item.logo | relative_url }}" alt="{{ item.name }}" class="entry-logo mt-1">
                             {% endif %}
                             <div class="media-body">
                                 <div>{% if item.url %}<a target="_blank" href="{{ item.url }}">{{ item.name }}</a>{% else %}{{ item.name }}{% endif %}</div>

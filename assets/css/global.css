@@ -110,6 +110,7 @@ h1, h2, h3, h4, h5, h6,
     height: 18px;
     object-fit: contain;
     flex: 0 0 26px;
+    margin-right: 0.5rem;
 }
 
 .publication-link-logo {
