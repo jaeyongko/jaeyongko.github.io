@@ -105,16 +105,6 @@ industry_experience:
   position: Sergeant
   date: Jan. 2021 - Jul. 2022
 
-teaching:
-- name: Peer Tutoring, SNU
-  logo: /assets/images/badges/snu_ui_download.png
-  position: "Course: Production Control (406.310)"
-  date: Sep. 2024 - Dec. 2024
-- name: Peer Tutoring, SNU
-  logo: /assets/images/badges/snu_ui_download.png
-  position: "Course: Human Factors Engineering (406.304)"
-  date: Sep. 2023 - Dec. 2023
-
 awards:
 - name: Travel Award
   logo: /assets/images/badges/neurips.jpeg

@@ -41,9 +41,17 @@ h1, h2, h3, h4, h5, h6,
     border-top-right-radius: var(--card-radius) !important;
 }
 
+.home-sections .shadow-sm {
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
 
 .text-profile-position {
     font-weight: 400;
+}
+
+.profile-name-ko {
+    font-family: "Noto Sans KR", sans-serif;
 }
 
 .text-profile-bio {
