@@ -20,6 +20,16 @@ body {
     padding-top: 5.0rem;
 }
 
+@media (min-width: 992px) {
+    .home-page {
+        background-color: #fcfcfd;
+    }
+
+    .home-page > .container-lg {
+        background-color: #fff;
+    }
+}
+
 h1, h2, h3, h4, h5, h6,
 .h1, .h2, .h3, .h4, .h5, .h6 {
     font-weight: 700;
