@@ -124,6 +124,22 @@ h1, h2, h3, h4, h5, h6,
     white-space: nowrap;
 }
 
+a.profile-link-scholar {
+    color: #4285f4;
+}
+
+a.profile-link-github {
+    color: #24292f;
+}
+
+a.profile-link-x {
+    color: #000;
+}
+
+a.profile-link-linkedin {
+    color: #0a66c2;
+}
+
 .profile-cv-link {
     font-size: calc(1em - 2pt);
 }
