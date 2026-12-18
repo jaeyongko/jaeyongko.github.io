@@ -54,8 +54,8 @@
                         {%- else -%}
                         {%- assign gscholar_url = 'https://scholar.google.com/citations?user=' | append: site.data.profile.gscholar -%}
                         {%- endif -%}
-                        <a class="profile-link-scholar px-1 no-break" target="_blank" href="{{ gscholar_url }}" aria-label="Google Scholar">
-                            <i class="ai ai-google-scholar" aria-hidden="true"></i>
+                        <a class="px-1 no-break" target="_blank" href="{{ gscholar_url }}" aria-label="Google Scholar">
+                            <img class="profile-icon" src="{{ '/assets/images/badges/google-scholar.png' | relative_url }}" alt="">
                         </a>
                         {% endif %}
                         

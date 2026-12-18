@@ -124,8 +124,10 @@ h1, h2, h3, h4, h5, h6,
     white-space: nowrap;
 }
 
-a.profile-link-scholar {
-    color: #4285f4;
+.profile-icon {
+    width: 1em;
+    height: 1em;
+    vertical-align: -0.125em;
 }
 
 a.profile-link-github {
