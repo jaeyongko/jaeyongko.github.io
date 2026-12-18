@@ -20,7 +20,7 @@ portrait_caption: "Jaeyong Ko"
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    Hi! I’m Jaeyong Ko | 고재용 | 🦫.<br>
+    <strong class="profile-greeting">Hi! I’m Jaeyong Ko (고재용, 🦫).</strong><br>
     I’m a master’s student in Industrial Engineering at Seoul
     National University, where I also earned my bachelor’s degree. Currently, I
     work with <a href="https://dsba.snu.ac.kr/professor/" target="_blank">Prof. Pilsung Kang</a>
