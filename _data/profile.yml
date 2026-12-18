@@ -1,9 +1,9 @@
-primary_name: "Jaeyong Ko"
+primary_name: "Jaeyong Ko | 고재용"
 secondary_name: ""
 navbar_name: "Jaeyong Ko"
 
 positions:
-- name: "M.S. Student · IE · SNU"
+- name: "Master's Student | IE | SNU"
 
 email: "jyko22@snu.ac.kr"
 cv_link: /cv/CV_jaeyongko_public.pdf
@@ -17,7 +17,7 @@ portrait_caption: "Jaeyong Ko"
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    <strong class="profile-greeting">Hi! I’m Jaeyong Ko 🦫 (고재용).</strong>
+    <strong class="profile-greeting">Hi! I’m Jaeyong 🦫.</strong>
   </p>
   <p>
     I’m a master’s student in Industrial Engineering at Seoul

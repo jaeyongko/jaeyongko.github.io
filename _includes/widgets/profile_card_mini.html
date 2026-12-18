@@ -58,7 +58,13 @@
                             <img class="profile-icon" src="{{ '/assets/images/badges/google-scholar.png' | relative_url }}" alt="">
                         </a>
                         {% endif %}
-                        
+
+                        {% if site.data.profile.linkedin %}
+                        <a class="profile-link-linkedin px-1 no-break" target="_blank" href="https://www.linkedin.com/in/{{ site.data.profile.linkedin }}" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin" aria-hidden="true"></i>
+                        </a>
+                        {% endif %}
+
                         {% if site.data.profile.github %}
                         <a class="profile-link-github px-1 no-break" target="_blank" href="https://github.com/{{ site.data.profile.github }}" aria-label="GitHub">
                             <i class="fab fa-github" aria-hidden="true"></i>
@@ -74,12 +80,6 @@
                         {% if site.data.profile.twitter %}
                         <a class="profile-link-x px-1 no-break" target="_blank" href="https://x.com/{{ site.data.profile.twitter }}" aria-label="X (Twitter)">
                             <i class="fab fa-x-twitter" aria-hidden="true"></i>
-                        </a>
-                        {% endif %}
-
-                        {% if site.data.profile.linkedin %}
-                        <a class="profile-link-linkedin px-1 no-break" target="_blank" href="https://www.linkedin.com/in/{{ site.data.profile.linkedin }}" aria-label="LinkedIn">
-                            <i class="fab fa-linkedin" aria-hidden="true"></i>
                         </a>
                         {% endif %}
 
