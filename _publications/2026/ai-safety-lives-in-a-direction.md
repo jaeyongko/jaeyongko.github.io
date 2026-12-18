@@ -8,7 +8,6 @@ authors:
   - Yoo-Min Jung
   - Jaeyong Ko
 pub: "NeurIPS 2026 Education Track"
-pub_post: " (Accepted)"
 abstract: >-
   An interactive lecture and lab explore a safety direction in
   vision-language models by detecting, bypassing, and restoring refusal
