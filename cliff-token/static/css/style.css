@@ -4,8 +4,7 @@
   --line: #d9dde3;
   --paper: #ffffff;
   --soft: #f5f7fa;
-  --accent: #1a73e8;
-  --accent-dark: #1558b0;
+  --accent: #086B33;
   --warm: #b4441c;
   --figure-width: 880px;
   --hero-title-size: clamp(26px, 3.3vw, 40px);
@@ -38,7 +37,7 @@ a {
 }
 
 a:hover {
-  color: var(--accent-dark);
+  color: var(--accent);
   text-decoration: underline;
 }
 
@@ -207,7 +206,7 @@ h1 {
 
 .page-nav a:hover {
   background: #eef2f7;
-  color: var(--accent-dark);
+  color: var(--accent);
   text-decoration: none;
 }
 
