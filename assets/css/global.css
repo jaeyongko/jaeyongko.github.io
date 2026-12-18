@@ -45,8 +45,16 @@ h1, h2, h3, h4, h5, h6,
     border-top-right-radius: var(--card-radius) !important;
 }
 
+.home-main-card > .row {
+    margin-top: 0.5rem !important;
+}
+
 .home-main-card > :first-child {
     margin-top: 0 !important;
+}
+
+.home-main-card > .row .card-body {
+    padding-block: 0.75rem !important;
 }
 
 .home-main-card .shadow-sm {

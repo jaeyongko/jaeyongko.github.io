@@ -18,7 +18,7 @@ body_class: home-page
         {% include widgets/debug_url.html %}
 
         <div class="home-sections">
-            <div class="home-main-card card border-0 shadow-sm bg-white mt-3">
+            <div class="home-main-card card border-0 bg-white mt-3">
                 {% if site.data.display.homepage.show_selected_publications %}
                 {% assign pubs = site.publications | sort: "date" | reverse | where: "selected", true %}
                 {%

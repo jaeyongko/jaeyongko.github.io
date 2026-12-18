@@ -41,12 +41,11 @@ short_bio: >-
 education:
 - name: Seoul National University
   logo: /assets/images/badges/snu_ui_download.png
-  position: M.S. in Industrial Engineering
-  date: Sep. 2025 - Present
-- name: Seoul National University
-  logo: /assets/images/badges/snu_ui_download.png
-  position: B.S. in Industrial Engineering
-  date: Mar. 2019 - Aug. 2025
+  degrees:
+  - position: Master in Industrial Engineering
+    date: Sep. 2025 - Present
+  - position: Bachelor in Industrial Engineering
+    date: Mar. 2019 - Aug. 2025
 
 experience:
 - name: Data Science & Business Analytics Lab, SNU
