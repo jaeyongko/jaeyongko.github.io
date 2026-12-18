@@ -19,6 +19,22 @@ body {
     padding-top: 5.0rem;
 }
 
+body[data-page="home"] {
+    position: relative;
+    isolation: isolate;
+}
+
+body[data-page="home"]::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    z-index: -1;
+    height: clamp(24rem, 50vw, 42rem);
+    background:
+        linear-gradient(to bottom, rgba(248, 249, 250, 0.68), rgba(248, 249, 250, 0.88) 65%, #f8f9fa),
+        url("../images/personal/sail1.jpg") center 40% / cover;
+}
+
 h1, h2, h3, h4, h5, h6,
 .h1, .h2, .h3, .h4, .h5, .h6 {
     font-weight: 700;

@@ -23,6 +23,9 @@
                 <div class="row">
                     <div class="col text-center h4">
                         {{ site.data.profile.primary_name }}
+                        {% if site.data.profile.secondary_name and site.data.profile.secondary_name != empty %}
+                        <small class="d-block" lang="ko">{{ site.data.profile.secondary_name }}</small>
+                        {% endif %}
                     </div>
                 </div>
 

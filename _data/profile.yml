@@ -1,5 +1,5 @@
-primary_name: "Jaeyong Ko | 고재용"
-secondary_name: ""
+primary_name: "Jaeyong Ko"
+secondary_name: "고재용"
 navbar_name: "Jaeyong Ko"
 
 positions:
@@ -122,7 +122,7 @@ awards:
   date: 2026
 - name: Master’s Student Research Grant (1 year)
   logo: /assets/images/badges/NRF.png
-  organization: "National Research Foundation of Korea — Project: Cliff Tokens: Identifying Single-Token Failure Triggers in LLM Mathematical Reasoning"
+  organization: "National Research Foundation of Korea"
   date: 2026
 - name: Outstanding Paper Award
   logo: /assets/images/badges/KDMS.png
